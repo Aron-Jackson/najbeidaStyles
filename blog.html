@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Najbeida Styles</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ======================================== -->
+    <!-- HEADER                                 -->
+    <!-- ======================================== -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-crown"></i>
+                    <span>Najbeida</span>
+                    <span class="logo-light">Styles</span>
+                </a>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="shop.html" class="nav-link">Shop</a></li>
+                    <li><a href="products.html" class="nav-link">Products</a></li>
+                    <li><a href="booking.html" class="nav-link">Booking</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="header-icons">
+                    <button class="icon-btn" id="searchToggle"><i class="fas fa-search"></i></button>
+                    <button class="icon-btn"><i class="fas fa-heart"></i><span class="badge">0</span></button>
+                    <button class="icon-btn"><i class="fas fa-shopping-bag"></i><span class="badge">0</span></button>
+                    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ======================================== -->
+    <!-- PAGE BANNER                            -->
+    <!-- ======================================== -->
+    <section class="page-banner">
+        <div class="container">
+            <div class="banner-content">
+                <h1>Our Blog</h1>
+                <nav class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span class="separator">/</span>
+                    <span>Blog</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- BLOG GRID                              -->
+    <!-- ======================================== -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Articles</span>
+                <h2 class="section-title">Latest <span>Fashion Insights</span></h2>
+                <p class="section-subtitle">Stay inspired with our fashion articles and style tips</p>
+            </div>
+
+            <div class="blog-grid">
+                <!-- Blog Post 1 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog1.jpg" alt="Fashion Trends 2026" loading="lazy">
+                        <!-- Replace blog1.jpg with your own image -->
+                        <div class="blog-category">Trends</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Jan 15, 2026</span>
+                            <span><i class="fas fa-user"></i> Amina Ibrahim</span>
+                        </div>
+                        <h3>The Top Fashion Trends for 2026</h3>
+                        <p>Discover the latest fashion trends that are taking the world by storm this year...</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog2.jpg" alt="Bridal Fashion" loading="lazy">
+                        <div class="blog-category">Bridal</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Jan 10, 2026</span>
+                            <span><i class="fas fa-user"></i> Ngozi Adeyemi</span>
+                        </div>
+                        <h3>Modern Bridal Fashion: What's Trending in 2026</h3>
+                        <p>From minimalist gowns to bold statements, explore the latest bridal fashion trends...</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog3.jpg" alt="Sustainable Fashion" loading="lazy">
+                        <div class="blog-category">Sustainability</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Jan 5, 2026</span>
+                            <span><i class="fas fa-user"></i> Amina Ibrahim</span>
+                        </div>
+                        <h3>Sustainable Fashion: How to Build an Eco-Friendly Wardrobe</h3>
+                        <p>Learn how to make conscious fashion choices that are both stylish and sustainable...</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 4 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog4.jpg" alt="African Print Fashion" loading="lazy">
+                        <div class="blog-category">African Fashion</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Dec 28, 2025</span>
+                            <span><i class="fas fa-user"></i> Chidi Okonkwo</span>
+                        </div>
+                        <h3>Celebrating African Print: Modern Ways to Wear Ankara</h3>
+                        <p>Explore creative and contemporary ways to incorporate African prints into your wardrobe...</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog5.jpg" alt="Corporate Style" loading="lazy">
+                        <div class="blog-category">Corporate Wear</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Dec 20, 2025</span>
+                            <span><i class="fas fa-user"></i> Grace Okafor</span>
+                        </div>
+                        <h3>Dressing for Success: Corporate Style Guide for Women</h3>
+                        <p>Tips and tricks for looking professional and stylish in the corporate world...</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog6.jpg" alt="Evening Wear" loading="lazy">
+                        <div class="blog-category">Evening Wear</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Dec 15, 2025</span>
+                            <span><i class="fas fa-user"></i> Ngozi Adeyemi</span>
+                        </div>
+                        <h3>How to Choose the Perfect Evening Gown for Any Event</h3>
+                        <p>Find the ideal evening dress for your body type and event with these expert tips...</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 7 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog7.jpg" alt="Wig Care" loading="lazy">
+                        <div class="blog-category">Wigs</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Dec 10, 2025</span>
+                            <span><i class="fas fa-user"></i> Amina Ibrahim</span>
+                        </div>
+                        <h3>Essential Wig Care Tips for Long-Lasting Style</h3>
+                        <p>Everything you need to know about maintaining and caring for your wigs...</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 8 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog8.jpg" alt="Accessories" loading="lazy">
+                        <div class="blog-category">Accessories</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Dec 5, 2025</span>
+                            <span><i class="fas fa-user"></i> Chidi Okonkwo</span>
+                        </div>
+                        <h3>The Art of Accessorizing: Elevate Any Outfit</h3>
+                        <p>Learn how to choose and style accessories to enhance your look and express your personality...</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 9 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog9.jpg" alt="Casual Style" loading="lazy">
+                        <div class="blog-category">Casual Wear</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Nov 28, 2025</span>
+                            <span><i class="fas fa-user"></i> Grace Okafor</span>
+                        </div>
+                        <h3>Effortless Casual Style: Chic Looks for Everyday</h3>
+                        <p>Discover how to look effortlessly stylish in your everyday casual wear...</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 10 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog10.jpg" alt="Fashion Consultation" loading="lazy">
+                        <div class="blog-category">Consultation</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Nov 20, 2025</span>
+                            <span><i class="fas fa-user"></i> Amina Ibrahim</span>
+                        </div>
+                        <h3>Why Fashion Consultation is Worth It</h3>
+                        <p>Discover how professional fashion consultation can transform your style and confidence...</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 11 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog11.jpg" alt="Mens Fashion" loading="lazy">
+                        <div class="blog-category">Menswear</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Nov 15, 2025</span>
+                            <span><i class="fas fa-user"></i> Tunde Balogun</span>
+                        </div>
+                        <h3>Modern Menswear: Stylish Looks for the Modern Man</h3>
+                        <p>Fashion tips and style inspiration for men who want to look their best...</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 12 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="images/blog12.jpg" alt="Handbag Guide" loading="lazy">
+                        <div class="blog-category">Handbags</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> Nov 10, 2025</span>
+                            <span><i class="fas fa-user"></i> Ngozi Adeyemi</span>
+                        </div>
+                        <h3>The Ultimate Guide to Choosing the Perfect Handbag</h3>
+                        <p>Everything you need to know about selecting the right handbag for any occasion...</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="section-footer">
+                <button class="btn btn-secondary" id="loadMoreBlog">Load More Articles <i class="fas fa-arrow-down"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- FOOTER                                 -->
+    <!-- ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-crown"></i>
+                        <span>Najbeida</span>
+                        <span class="logo-light">Styles</span>
+                    </a>
+                    <p>Elevating fashion with elegance and style. Since 2010, we've been crafting premium fashion pieces that empower individuals to express their unique identity.</p>
+                    <div class="footer-socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html">Custom Tailoring</a></li>
+                        <li><a href="services.html">Bridal Wear</a></li>
+                        <li><a href="services.html">Fashion Consultation</a></li>
+                        <li><a href="services.html">Alterations</a></li>
+                        <li><a href="booking.html">Book Appointment</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i><span>12 Fashion Avenue, Victoria Island, Lagos</span></li>
+                        <li><i class="fas fa-phone"></i><span>+234 800 555 0199</span></li>
+                        <li><i class="fas fa-envelope"></i><span>hello@najbeidastyles.com</span></li>
+                        <li><i class="fas fa-clock"></i><span>Mon-Sat: 9:00 AM - 8:00 PM</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 <a href="index.html">Najbeida Styles</a>. All Rights Reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="privacy.html">Privacy Policy</a>
+                        <span>|</span>
+                        <a href="terms.html">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+    <script src="script.js"></script>
+</body>
+</html>

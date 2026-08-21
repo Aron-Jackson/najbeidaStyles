@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Najbeida Styles</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ======================================== -->
+    <!-- HEADER                                 -->
+    <!-- ======================================== -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-crown"></i>
+                    <span>Najbeida</span>
+                    <span class="logo-light">Styles</span>
+                </a>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="shop.html" class="nav-link">Shop</a></li>
+                    <li><a href="products.html" class="nav-link">Products</a></li>
+                    <li><a href="booking.html" class="nav-link">Booking</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="faq.html" class="nav-link active">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="header-icons">
+                    <button class="icon-btn" id="searchToggle"><i class="fas fa-search"></i></button>
+                    <button class="icon-btn"><i class="fas fa-heart"></i><span class="badge">0</span></button>
+                    <button class="icon-btn"><i class="fas fa-shopping-bag"></i><span class="badge">0</span></button>
+                    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ======================================== -->
+    <!-- PAGE BANNER                            -->
+    <!-- ======================================== -->
+    <section class="page-banner">
+        <div class="container">
+            <div class="banner-content">
+                <h1>Frequently Asked Questions</h1>
+                <nav class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span class="separator">/</span>
+                    <span>FAQ</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- FAQ ACCORDION                          -->
+    <!-- ======================================== -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Help Center</span>
+                <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+                <p class="section-subtitle">Find answers to the most common questions about our services</p>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-column">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>What services does Najbeida Styles offer?</h3>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We offer a comprehensive range of fashion services including custom tailoring, bridal wear, evening wear, casual wear, corporate wear, fashion consultation, fabric sales, alterations, home visits, and delivery services. Our goal is to provide a complete fashion experience for our clients.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>How do I book an appointment?</h3>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>You can book an appointment through our Booking page. Simply fill in your details, select your preferred service, choose a date and time, and we'll confirm your appointment within 24 hours. You can also call us directly at +234 800 555 0199 to schedule your appointment.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>How long does custom tailoring take?</h3>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>The timeline for custom tailoring varies depending on the complexity of the garment and our current workload. Typically, it takes 2-4 weeks for most custom orders. We'll provide you with a specific timeline during your consultation and keep you updated throughout the process.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>Do you offer online shopping and delivery?</h3>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! We offer online shopping through our Shop and Products pages. We provide nationwide delivery across Nigeria and international shipping. Delivery times vary depending on your location, but we ensure your items are packaged securely and arrive in perfect condition.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 5 -->
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>What is your return policy?</h3>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We offer a 14-day return policy for ready-to-wear items. Items must be in their original condition with tags attached. Custom-made items are non-refundable, but we'll work with you to make any necessary adjustments. Please contact us for more details about our return process.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 6 -->
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>Do you offer home visit services?</h3>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, we offer home visit services for your convenience. Our team will come to your home for consultations, measurements, and fittings. This service is especially popular for brides and busy professionals. Additional charges may apply depending on your location.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-column">
+                    <!-- FAQ 7 -->
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>What fabrics do you use?</h3>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We source high-quality fabrics from around the world, including silk, satin, linen, cotton, lace, and authentic African prints. We also offer a wide selection of premium fabrics for purchase. During your consultation, we can help you choose the perfect fabric for your project.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 8 -->
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>How much does custom tailoring cost?</h3>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>The cost of custom tailoring varies based on the garment type, fabric choice, complexity of design, and additional details. We provide transparent pricing and will give you a detailed quote during your consultation. Visit our Pricing page for more information on our service rates.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 9 -->
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>Do you provide fashion consultation services?</h3>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely! Our fashion consultation services include personal style assessment, wardrobe audits and curation, color and fabric analysis, and complete style makeovers. Our expert consultants will help you discover and enhance your personal style.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 10 -->
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>Do you offer alterations for existing garments?</h3>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, we provide professional alteration services for existing garments. Whether you need hemming, resizing, restyling, or repairs, our expert tailors can help. We'll assess your garment and provide you with a quote for the work needed.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 11 -->
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>What payment methods do you accept?</h3>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We accept various payment methods including bank transfers, credit/debit cards, and mobile money. For online purchases, we offer secure payment processing. For custom orders, we require a deposit before work begins, with the balance due upon completion.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 12 -->
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>How can I contact customer support?</h3>
+                            <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>You can reach our customer support team through multiple channels: phone at +234 800 555 0199, email at hello@najbeidastyles.com, or through our Contact page. Our team is available Monday through Saturday, 9:00 AM to 8:00 PM, and we strive to respond to all inquiries within 24 hours.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Still Have Questions -->
+            <div class="faq-contact">
+                <div class="faq-contact-content">
+                    <i class="fas fa-headset"></i>
+                    <h3>Still Have Questions?</h3>
+                    <p>Our team is here to help you with any additional questions you may have</p>
+                    <div class="faq-contact-buttons">
+                        <a href="contact.html" class="btn btn-primary">
+                            <i class="fas fa-envelope"></i> Contact Us
+                        </a>
+                        <a href="booking.html" class="btn btn-secondary">
+                            <i class="fas fa-calendar-check"></i> Book Consultation
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- FOOTER                                 -->
+    <!-- ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-crown"></i>
+                        <span>Najbeida</span>
+                        <span class="logo-light">Styles</span>
+                    </a>
+                    <p>Elevating fashion with elegance and style. Since 2010, we've been crafting premium fashion pieces that empower individuals to express their unique identity.</p>
+                    <div class="footer-socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html">Custom Tailoring</a></li>
+                        <li><a href="services.html">Bridal Wear</a></li>
+                        <li><a href="services.html">Fashion Consultation</a></li>
+                        <li><a href="services.html">Alterations</a></li>
+                        <li><a href="booking.html">Book Appointment</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i><span>12 Fashion Avenue, Victoria Island, Lagos</span></li>
+                        <li><i class="fas fa-phone"></i><span>+234 800 555 0199</span></li>
+                        <li><i class="fas fa-envelope"></i><span>hello@najbeidastyles.com</span></li>
+                        <li><i class="fas fa-clock"></i><span>Mon-Sat: 9:00 AM - 8:00 PM</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 <a href="index.html">Najbeida Styles</a>. All Rights Reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="privacy.html">Privacy Policy</a>
+                        <span>|</span>
+                        <a href="terms.html">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+    <script src="script.js"></script>
+
+    <script>
+        // FAQ Accordion Toggle Function
+        function toggleFAQ(element) {
+            const faqItem = element.parentElement;
+            const faqAnswer = faqItem.querySelector('.faq-answer');
+            const icon = element.querySelector('.faq-icon i');
+            
+            // Close all other items
+            const allItems = document.querySelectorAll('.faq-item');
+            allItems.forEach(item => {
+                if (item !== faqItem) {
+                    item.classList.remove('active');
+                    const answer = item.querySelector('.faq-answer');
+                    const itemIcon = item.querySelector('.faq-icon i');
+                    if (answer) {
+                        answer.style.display = 'none';
+                    }
+                    if (itemIcon) {
+                        itemIcon.className = 'fas fa-plus';
+                    }
+                }
+            });
+
+            // Toggle current item
+            faqItem.classList.toggle('active');
+            if (faqItem.classList.contains('active')) {
+                faqAnswer.style.display = 'block';
+                icon.className = 'fas fa-minus';
+            } else {
+                faqAnswer.style.display = 'none';
+                icon.className = 'fas fa-plus';
+            }
+        }
+
+        // Initialize - hide all answers
+        document.addEventListener('DOMContentLoaded', function() {
+            const answers = document.querySelectorAll('.faq-answer');
+            answers.forEach(answer => {
+                answer.style.display = 'none';
+            });
+        });
+    </script>
+</body>
+</html>

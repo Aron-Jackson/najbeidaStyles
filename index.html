@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Najbeida Styles - Luxury Fashion & Style</title>
+    
+    <!-- Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6 (Free Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ======================================== -->
+    <!-- LOADING SCREEN                          -->
+    <!-- ======================================== -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loader">
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <p class="loader-text">Najbeida Styles</p>
+        </div>
+    </div>
+
+    <!-- ======================================== -->
+    <!-- SCROLL PROGRESS BAR                     -->
+    <!-- ======================================== -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ======================================== -->
+    <!-- HEADER / NAVIGATION                     -->
+    <!-- ======================================== -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <i class="fas fa-crown"></i>
+                    <span>Najbeida</span>
+                    <span class="logo-light">Styles</span>
+                </a>
+
+                <!-- Navigation Links -->
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="shop.html" class="nav-link">Shop</a></li>
+                    <li><a href="products.html" class="nav-link">Products</a></li>
+                    <li><a href="booking.html" class="nav-link">Booking</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <!-- Header Icons (Search, Cart, Wishlist) -->
+                <div class="header-icons">
+                    <button class="icon-btn" id="searchToggle" aria-label="Search">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="icon-btn" aria-label="Wishlist">
+                        <i class="fas fa-heart"></i>
+                        <span class="badge">0</span>
+                    </button>
+                    <button class="icon-btn" aria-label="Cart">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="badge">0</span>
+                    </button>
+                    <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Search Bar -->
+            <div class="search-bar" id="searchBar">
+                <div class="search-container">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search for products, categories, or styles..." id="searchInput">
+                    <button class="search-close" id="searchClose">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ======================================== -->
+    <!-- HERO SECTION                           -->
+    <!-- ======================================== -->
+    <section class="hero" id="hero">
+        <div class="hero-slider">
+            <!-- Slide 1 -->
+            <div class="hero-slide active">
+                <div class="hero-bg" style="background-image: url('images/WhatsApp\ Image\ 2026-07-04\ at\ 2.38.28\ PM.jpeg');">
+                    <!-- Replace hero1.jpg with your own hero image -->
+                    <div class="hero-overlay"></div>
+                </div>
+                <div class="hero-content container">
+                    <span class="hero-tag">Spring Collection 2026</span>
+                    <h1 class="hero-title">
+                        <span class="typing-text" id="typingText">Elevate Your</span>
+                        <br>
+                        <span class="hero-highlight">Fashion Statement</span>
+                    </h1>
+                    <p class="hero-subtitle">Discover the latest trends in luxury fashion, handcrafted with elegance and style.</p>
+                    <div class="hero-buttons">
+                        <a href="shop.html" class="btn btn-primary">
+                            <i class="fas fa-shopping-bag"></i> Shop Now
+                        </a>
+                        <a href="about.html" class="btn btn-secondary">
+                            <i class="fas fa-play-circle"></i> Our Story
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="hero-slide">
+                <div class="hero-bg" style="background-image: url('images/WhatsApp\ Image\ 2026-07-04\ at\ 2.37.49\ PM.jpeg');">
+                    <!-- Replace hero2.jpg with your own hero image -->
+                    <div class="hero-overlay"></div>
+                </div>
+                <div class="hero-content container">
+                    <span class="hero-tag">Custom Tailoring</span>
+                    <h1 class="hero-title">
+                        <span>Made to</span>
+                        <br>
+                        <span class="hero-highlight">Perfect Fit</span>
+                    </h1>
+                    <p class="hero-subtitle">Experience the art of bespoke fashion with our expert tailoring services.</p>
+                    <div class="hero-buttons">
+                        <a href="booking.html" class="btn btn-primary">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                        <a href="services.html" class="btn btn-secondary">
+                            <i class="fas fa-crown"></i> Explore Services
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="hero-slide">
+                <div class="hero-bg" style="background-image: url('images/WhatsApp\ Image\ 2026-07-04\ at\ 2.37.50\ PM.jpeg');">
+                    <!-- Replace hero3.jpg with your own hero image -->
+                    <div class="hero-overlay"></div>
+                </div>
+                <div class="hero-content container">
+                    <span class="hero-tag">Bridal Collection</span>
+                    <h1 class="hero-title">
+                        <span>Your Dream</span>
+                        <br>
+                        <span class="hero-highlight">Wedding Awaits</span>
+                    </h1>
+                    <p class="hero-subtitle">From engagement to the aisle, we craft the perfect look for your special day.</p>
+                    <div class="hero-buttons">
+                        <a href="gallery.html" class="btn btn-primary">
+                            <i class="fas fa-camera"></i> View Gallery
+                        </a>
+                        <a href="contact.html" class="btn btn-secondary">
+                            <i class="fas fa-envelope"></i> Inquire Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+            <button class="slider-btn prev-btn" id="prevSlide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="slider-btn next-btn" id="nextSlide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- Slider Dots -->
+        <div class="slider-dots" id="sliderDots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- STATISTICS SECTION                      -->
+    <!-- ======================================== -->
+    <section class="statistics">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="stat-number" data-count="15">0</div>
+                    <div class="stat-label">Years of Excellence</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number" data-count="5000">0</div>
+                    <div class="stat-label">Happy Customers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <div class="stat-number" data-count="12000">0</div>
+                    <div class="stat-label">Products Sold</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="stat-number" data-count="4.9">0</div>
+                    <div class="stat-label">Average Rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- FEATURED COLLECTIONS                    -->
+    <!-- ======================================== -->
+    <section class="featured-collections">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Collections</span>
+                <h2 class="section-title">Featured <span>Collections</span></h2>
+                <p class="section-subtitle">Explore our curated selection of premium fashion collections</p>
+            </div>
+
+            <div class="collections-grid">
+                <!-- Collection 1 -->
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="images/hand bag 3.jpeg" alt="hand bags">
+                        <!-- Replace collection1.jpg with your own image -->
+                        <div class="collection-overlay">
+                            <div class="collection-info">
+                                <h3>Summer Breeze</h3>
+                                <p>Light & Airy Styles</p>
+                                <a href="shop.html" class="btn btn-outline-light">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Collection 2 -->
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="images/backless dress .jpeg" alt="backless">
+                        <!-- Replace collection2.jpg with your own image -->
+                        <div class="collection-overlay">
+                            <div class="collection-info">
+                                <h3>Dress Dreams</h3>
+                                <p>Classy & Elegant</p>
+                                <a href="shop.html" class="btn btn-outline-light">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Collection 3 -->
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="images/cooperate collection .jpeg" alt="Corporate Collection">
+                        <!-- Replace collection3.jpg with your own image -->
+                        <div class="collection-overlay">
+                            <div class="collection-info">
+                                <h3>Executive Style</h3>
+                                <p>Corporate & Professional</p>
+                                <a href="shop.html" class="btn btn-outline-light">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Collection 4 -->
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="images/cooperate baddies .jpeg" alt="Baddies">
+                        <!-- Replace collection4.jpg with your own image -->
+                        <div class="collection-overlay">
+                            <div class="collection-info">
+                                <h3>Summer buddies</h3>
+                                <p>African Print Designs</p>
+                                <a href="shop.html" class="btn btn-outline-light">Explore</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- FEATURED PRODUCTS                       -->
+    <!-- ======================================== -->
+    <section class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Products</span>
+                <h2 class="section-title">Best <span>Sellers</span></h2>
+                <p class="section-subtitle">Our most popular pieces loved by customers worldwide</p>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="dresses">
+                    <div class="product-image">
+                        <img src="images/Floral Print Maxi Dress.webp" alt="Floral Print Dress">
+                        <!-- Replace product1.jpg with your own image -->
+                        <div class="product-actions">
+                            <button class="product-action-btn" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Quick View">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </div>
+                        <div class="product-badge">New</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(125)</span>
+                        </div>
+                        <h3 class="product-name">Floral Print Maxi Dress</h3>
+                        <div class="product-meta">
+                            <span class="product-category">Dresses</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$89.00</span>
+                            <span class="original-price">$129.00</span>
+                        </div>
+                        <button class="btn btn-primary btn-add-to-cart">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-category="wigs">
+                    <div class="product-image">
+                        <img src="images/HD Lace Front Wig.webp" alt="Lace Front Wig">
+                        <!-- Replace product2.jpg with your own image -->
+                        <div class="product-actions">
+                            <button class="product-action-btn" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Quick View">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </div>
+                        <div class="product-badge">Trending</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(89)</span>
+                        </div>
+                        <h3 class="product-name">HD Lace Front Wig - 24"</h3>
+                        <div class="product-meta">
+                            <span class="product-category">Wigs</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$245.00</span>
+                        </div>
+                        <button class="btn btn-primary btn-add-to-cart">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-category="handbags">
+                    <div class="product-image">
+                        <img src="images/dior bag .jpeg" alt="Leather Handbag">
+                        <!-- Replace product3.jpg with your own image -->
+                        <div class="product-actions">
+                            <button class="product-action-btn" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Quick View">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </div>
+                        <div class="product-badge">Sale</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(67)</span>
+                        </div>
+                        <h3 class="product-name">Premium Leather Tote Bag</h3>
+                        <div class="product-meta">
+                            <span class="product-category">Handbags</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$159.00</span>
+                            <span class="original-price">$210.00</span>
+                        </div>
+                        <button class="btn btn-primary btn-add-to-cart">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-category="shoes">
+                    <div class="product-image">
+                        <img src="images/Stiletto Heels with Crystal Detail.webp" alt="Evening Heels">
+                        <!-- Replace product4.jpg with your own image -->
+                        <div class="product-actions">
+                            <button class="product-action-btn" aria-label="Add to Wishlist">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="product-action-btn" aria-label="Quick View">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(92)</span>
+                        </div>
+                        <h3 class="product-name">Stiletto Heels with Crystal Detail</h3>
+                        <div class="product-meta">
+                            <span class="product-category">Shoes</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$135.00</span>
+                        </div>
+                        <button class="btn btn-primary btn-add-to-cart">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-footer">
+                <a href="shop.html" class="btn btn-secondary">View All Products <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- WHY CHOOSE US                          -->
+    <!-- ======================================== -->
+    <section class="why-choose-us">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why Us</span>
+                <h2 class="section-title">Why Choose <span>Najbeida Styles</span></h2>
+                <p class="section-subtitle">Experience the difference that sets us apart</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Premium Quality</h3>
+                    <p>We source only the finest materials and fabrics for all our products.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-scissors"></i>
+                    </div>
+                    <h3>Expert Tailoring</h3>
+                    <p>Our master tailors create bespoke pieces that fit you perfectly.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Timely Delivery</h3>
+                    <p>We value your time and ensure prompt delivery for every order.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Customer Centric</h3>
+                    <p>Your satisfaction is our priority, and we go the extra mile for you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- ABOUT PREVIEW                          -->
+    <!-- ======================================== -->
+    <section class="about-preview">
+        <div class="container">
+            <div class="about-preview-grid">
+                <div class="about-preview-content">
+                    <span class="section-tag">About Us</span>
+                    <h2 class="section-title">Crafting <span>Fashion</span> with Passion</h2>
+                    <p class="about-text">At Najbeida Styles, we believe that fashion is more than just clothing – it's an expression of identity, culture, and art. Since our founding in 2010, we've been dedicated to creating pieces that empower individuals to look and feel their best.</p>
+                    <p class="about-text">From custom tailoring to ready-to-wear collections, every piece is crafted with meticulous attention to detail and a commitment to excellence that has made us a trusted name in the fashion industry.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>10+ Years of Excellence</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>5000+ Happy Customers</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>100% Satisfaction Guarantee</span>
+                        </div>
+                    </div>
+                    <a href="about.html" class="btn btn-primary">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="about-preview-image">
+                    <img src="images/home_main_img.png" alt="About Najbeida Styles">
+                    <!-- Replace about-preview.jpg with your own image -->
+                    <div class="about-experience-badge">
+                        <span>2</span>
+                        <p>Years of<br>Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- SERVICES PREVIEW                       -->
+    <!-- ======================================== -->
+    <section class="services-preview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Services</span>
+                <h2 class="section-title">Our <span>Services</span></h2>
+                <p class="section-subtitle">Discover the range of fashion services we offer</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3>Custom Tailoring</h3>
+                    <p>Bespoke garments tailored to your exact measurements and preferences.</p>
+                    <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-ring"></i>
+                    </div>
+                    <h3>Bridal Wear</h3>
+                    <p>Stunning wedding gowns and bridal party attire crafted with love.</p>
+                    <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Fashion Consultation</h3>
+                    <p>Expert style advice and wardrobe curation for every occasion.</p>
+                    <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="section-footer">
+                <a href="services.html" class="btn btn-secondary">View All Services <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- TESTIMONIALS PREVIEW                   -->
+    <!-- ======================================== -->
+    <section class="testimonials-preview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our <span>Customers</span> Say</h2>
+                <p class="section-subtitle">Real stories from real people who love Najbeida Styles</p>
+            </div>
+
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Najbeida Styles transformed my vision into reality for my wedding day. The dress was absolutely perfect and I received countless compliments."</p>
+                        <div class="testimonial-author">
+                            <img src="images/testimonial1.jpg" alt="Sarah">
+                            <!-- Replace testimonial1.jpg with your own image -->
+                            <div class="author-info">
+                                <h4>Sarah Adeyemi</h4>
+                                <p>Bride, 2025</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The quality of their work is unmatched. I've been a loyal customer for 5 years and every piece I've purchased has exceeded my expectations."</p>
+                        <div class="testimonial-author">
+                            <img src="images/testimonial2.jpg" alt="Michael">
+                            <!-- Replace testimonial2.jpg with your own image -->
+                            <div class="author-info">
+                                <h4>Michael Johnson</h4>
+                                <p>Corporate Client</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="testimonial-text">"Their attention to detail and customer service is exceptional. I always feel special when I visit the boutique or shop online."</p>
+                        <div class="testimonial-author">
+                            <img src="images/testimonial3.jpg" alt="Chidinma">
+                            <!-- Replace testimonial3.jpg with your own image -->
+                            <div class="author-info">
+                                <h4>Chidinma Nwachukwu</h4>
+                                <p>Fashion Enthusiast</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-controls">
+                <button class="testimonial-btn prev-testimonial" id="prevTestimonial">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="testimonial-dots" id="testimonialDots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                </div>
+                <button class="testimonial-btn next-testimonial" id="nextTestimonial">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================= -->
+    <!-- INSTAGRAM STYLE GALLERY                -->
+    <!-- ======================================== -->
+    <section class="instagram-gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Instagram</span>
+                <h2 class="section-title">Follow <span>@najbeidastyles</span></h2>
+                <p class="section-subtitle">Get inspired by our latest looks and behind-the-scenes moments</p>
+            </div>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="images/tight dress 2 .jpeg" alt="Instagram Post 1">
+                <!-- Replace instagram1.jpg with your own image -->
+                <div class="gallery-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/cooperate collection .jpeg" alt="Instagram Post 2">
+                <!-- Replace instagram2.jpg with your own image -->
+                <div class="gallery-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/cooperate baddies .jpeg" alt="Instagram Post 3">
+                <!-- Replace instagram3.jpg with your own image -->
+                <div class="gallery-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/Floral Print Maxi Dress.webp" alt="Instagram Post 4">
+                <!-- Replace instagram4.jpg with your own image -->
+                <div class="gallery-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/HD Lace Front Wig.webp" alt="Instagram Post 5">
+                <!-- Replace instagram5.jpg with your own image -->
+                <div class="gallery-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="images/insta.jpeg" alt="Instagram Post 6">
+                <!-- Replace instagram6.jpg with your own image -->
+                <div class="gallery-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- NEWSLETTER SECTION                     -->
+    <!-- ======================================== -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <i class="fas fa-envelope-open-text"></i>
+                    <h2>Subscribe to Our Newsletter</h2>
+                    <p>Stay updated with the latest collections, exclusive offers, and fashion tips.</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <div class="form-group">
+                        <input type="email" placeholder="Enter your email address" id="newsletterEmail" required>
+                        <button type="submit" class="btn btn-primary">
+                            Subscribe <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <p class="form-note">We'll never share your email with anyone else.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- MAP SECTION                            -->
+    <!-- ======================================== -->
+    <section class="map-section">
+        <div class="container">
+            <div class="map-container">
+                <!-- Google Maps Placeholder -->
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h3>Find Us</h3>
+                    <p>12 Fashion Avenue, Victoria Island, Lagos</p>
+                    <div class="map-embed">
+                        <!-- Replace with actual Google Maps embed -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.026820273449!2d3.419777313877325!3d6.51248372429763!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8b2f4a1234ab%3A0x1234567890abcdef!2sVictoria%20Island%2C%20Lagos!5e0!3m2!1sen!2sng!4v1700000000000" 
+                            width="100%" 
+                            height="400" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- FOOTER                                 -->
+    <!-- ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- About Section -->
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-crown"></i>
+                        <span>Najbeida</span>
+                        <span class="logo-light">Styles</span>
+                    </a>
+                    <p>Elevating fashion with elegance and style. Since 2010, we've been crafting premium fashion pieces that empower individuals to express their unique identity.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="footer-links">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html">Custom Tailoring</a></li>
+                        <li><a href="services.html">Bridal Wear</a></li>
+                        <li><a href="services.html">Fashion Consultation</a></li>
+                        <li><a href="services.html">Alterations</a></li>
+                        <li><a href="booking.html">Book Appointment</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>12 Fashion Avenue, Victoria Island, Lagos</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+234 800 555 0199</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@najbeidastyles.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Mon-Sat: 9:00 AM - 8:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 <a href="index.html">Najbeida Styles</a>. All Rights Reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="privacy.html">Privacy Policy</a>
+                        <span>|</span>
+                        <a href="terms.html">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================================== -->
+    <!-- BACK TO TOP BUTTON                     -->
+    <!-- ======================================== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to Top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- ======================================== -->
+    <!-- LIGHTBOX OVERLAY                      -->
+    <!-- ======================================== -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <img src="" alt="Lightbox Image" class="lightbox-image" id="lightboxImage">
+        <button class="lightbox-btn lightbox-prev" id="lightboxPrev">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-btn lightbox-next" id="lightboxNext">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- ======================================== -->
+    <!-- JAVASCRIPT                             -->
+    <!-- ======================================== -->
+    <script src="script.js"></script>
+</body>
+</html>

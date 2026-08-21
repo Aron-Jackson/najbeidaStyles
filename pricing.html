@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - Najbeida Styles</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ======================================== -->
+    <!-- HEADER                                 -->
+    <!-- ======================================== -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-crown"></i>
+                    <span>Najbeida</span>
+                    <span class="logo-light">Styles</span>
+                </a>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="shop.html" class="nav-link">Shop</a></li>
+                    <li><a href="products.html" class="nav-link">Products</a></li>
+                    <li><a href="booking.html" class="nav-link">Booking</a></li>
+                    <li><a href="pricing.html" class="nav-link active">Pricing</a></li>
+                    <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="header-icons">
+                    <button class="icon-btn" id="searchToggle"><i class="fas fa-search"></i></button>
+                    <button class="icon-btn"><i class="fas fa-heart"></i><span class="badge">0</span></button>
+                    <button class="icon-btn"><i class="fas fa-shopping-bag"></i><span class="badge">0</span></button>
+                    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ======================================== -->
+    <!-- PAGE BANNER                            -->
+    <!-- ======================================== -->
+    <section class="page-banner">
+        <div class="container">
+            <div class="banner-content">
+                <h1>Our Pricing</h1>
+                <nav class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span class="separator">/</span>
+                    <span>Pricing</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- PRICING PLANS                          -->
+    <!-- ======================================== -->
+    <section class="pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Pricing</span>
+                <h2 class="section-title">Our <span>Service Plans</span></h2>
+                <p class="section-subtitle">Choose the plan that fits your fashion needs</p>
+            </div>
+
+            <!-- Toggle for Monthly/Yearly -->
+            <div class="pricing-toggle">
+                <span class="toggle-label">Monthly</span>
+                <div class="toggle-switch" id="pricingToggle">
+                    <div class="toggle-slider"></div>
+                </div>
+                <span class="toggle-label">Yearly <span class="save-badge">Save 20%</span></span>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Plan 1: Basic -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Basic</h3>
+                        <p class="plan-desc">Essential fashion services</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount" data-monthly="49" data-yearly="470">49</span>
+                        <span class="period">/ month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 1 consultation per month</li>
+                        <li><i class="fas fa-check"></i> Basic styling advice</li>
+                        <li><i class="fas fa-check"></i> Email support</li>
+                        <li><i class="fas fa-check"></i> 10% off services</li>
+                        <li><i class="fas fa-times"></i> Priority booking</li>
+                        <li><i class="fas fa-times"></i> Home visits</li>
+                    </ul>
+                    <a href="booking.html" class="btn btn-secondary">Get Started</a>
+                </div>
+
+                <!-- Plan 2: Premium (Popular) -->
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Premium</h3>
+                        <p class="plan-desc">Complete fashion experience</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount" data-monthly="99" data-yearly="950">99</span>
+                        <span class="period">/ month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 4 consultations per month</li>
+                        <li><i class="fas fa-check"></i> Premium styling advice</li>
+                        <li><i class="fas fa-check"></i> Priority email & phone support</li>
+                        <li><i class="fas fa-check"></i> 20% off all services</li>
+                        <li><i class="fas fa-check"></i> Priority booking</li>
+                        <li><i class="fas fa-check"></i> 1 home visit per month</li>
+                    </ul>
+                    <a href="booking.html" class="btn btn-primary">Get Started</a>
+                </div>
+
+                <!-- Plan 3: VIP -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>VIP</h3>
+                        <p class="plan-desc">Ultimate luxury service</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount" data-monthly="199" data-yearly="1910">199</span>
+                        <span class="period">/ month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Unlimited consultations</li>
+                        <li><i class="fas fa-check"></i> Personal style consultant</li>
+                        <li><i class="fas fa-check"></i> 24/7 VIP support</li>
+                        <li><i class="fas fa-check"></i> 30% off all services</li>
+                        <li><i class="fas fa-check"></i> Guaranteed priority booking</li>
+                        <li><i class="fas fa-check"></i> Unlimited home visits</li>
+                    </ul>
+                    <a href="booking.html" class="btn btn-secondary">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- SERVICE PRICES                         -->
+    <!-- ======================================== -->
+    <section class="service-prices">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">A La Carte</span>
+                <h2 class="section-title">Individual <span>Service Prices</span></h2>
+                <p class="section-subtitle">Pay per service with transparent pricing</p>
+            </div>
+
+            <div class="price-grid">
+                <div class="price-item">
+                    <div class="price-icon"><i class="fas fa-cut"></i></div>
+                    <div class="price-details">
+                        <h4>Custom Tailoring</h4>
+                        <p>Bespoke garments made to your measurements</p>
+                    </div>
+                    <div class="price-amount">$150 - $500</div>
+                </div>
+
+                <div class="price-item">
+                    <div class="price-icon"><i class="fas fa-ring"></i></div>
+                    <div class="price-details">
+                        <h4>Bridal Wear</h4>
+                        <p>Wedding gowns and bridal party attire</p>
+                    </div>
+                    <div class="price-amount">$500 - $2,500</div>
+                </div>
+
+                <div class="price-item">
+                    <div class="price-icon"><i class="fas fa-star"></i></div>
+                    <div class="price-details">
+                        <h4>Evening Wear</h4>
+                        <p>Formal gowns for special occasions</p>
+                    </div>
+                    <div class="price-amount">$200 - $800</div>
+                </div>
+
+                <div class="price-item">
+                    <div class="price-icon"><i class="fas fa-tshirt"></i></div>
+                    <div class="price-details">
+                        <h4>Casual Wear</h4>
+                        <p>Everyday fashion and street style</p>
+                    </div>
+                    <div class="price-amount">$80 - $300</div>
+                </div>
+
+                <div class="price-item">
+                    <div class="price-icon"><i class="fas fa-briefcase"></i></div>
+                    <div class="price-details">
+                        <h4>Corporate Wear</h4>
+                        <p>Professional suits and office attire</p>
+                    </div>
+                    <div class="price-amount">$150 - $450</div>
+                </div>
+
+                <div class="price-item">
+                    <div class="price-icon"><i class="fas fa-paint-brush"></i></div>
+                    <div class="price-details">
+                        <h4>Fashion Consultation</h4>
+                        <p>Professional style advice and wardrobe curation</p>
+                    </div>
+                    <div class="price-amount">$75 / hour</div>
+                </div>
+
+                <div class="price-item">
+                    <div class="price-icon"><i class="fas fa-roll-forward"></i></div>
+                    <div class="price-details">
+                        <h4>Fabric Sales</h4>
+                        <p>Premium fabrics from around the world</p>
+                    </div>
+                    <div class="price-amount">$20 - $200 / yd</div>
+                </div>
+
+                <div class="price-item">
+                    <div class="price-icon"><i class="fas fa-scissors"></i></div>
+                    <div class="price-details">
+                        <h4>Alterations</h4>
+                        <p>Professional garment alterations and repairs</p>
+                    </div>
+                    <div class="price-amount">$30 - $150</div>
+                </div>
+
+                <div class="price-item">
+                    <div class="price-icon"><i class="fas fa-home"></i></div>
+                    <div class="price-details">
+                        <h4>Home Visits</h4>
+                        <p>In-home consultations and fittings</p>
+                    </div>
+                    <div class="price-amount">$100 + travel</div>
+                </div>
+
+                <div class="price-item">
+                    <div class="price-icon"><i class="fas fa-truck"></i></div>
+                    <div class="price-details">
+                        <h4>Delivery Services</h4>
+                        <p>Nationwide and international shipping</p>
+                    </div>
+                    <div class="price-amount">$20 - $150</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- CTA SECTION                            -->
+    <!-- ======================================== -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to <span>Get Started</span>?</h2>
+                <p>Contact us for a personalized quote or book your consultation today</p>
+                <div class="cta-buttons">
+                    <a href="booking.html" class="btn btn-primary">
+                        <i class="fas fa-calendar-check"></i> Book Now
+                    </a>
+                    <a href="contact.html" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i> Contact Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- FOOTER                                 -->
+    <!-- ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-crown"></i>
+                        <span>Najbeida</span>
+                        <span class="logo-light">Styles</span>
+                    </a>
+                    <p>Elevating fashion with elegance and style. Since 2010, we've been crafting premium fashion pieces that empower individuals to express their unique identity.</p>
+                    <div class="footer-socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html">Custom Tailoring</a></li>
+                        <li><a href="services.html">Bridal Wear</a></li>
+                        <li><a href="services.html">Fashion Consultation</a></li>
+                        <li><a href="services.html">Alterations</a></li>
+                        <li><a href="booking.html">Book Appointment</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i><span>12 Fashion Avenue, Victoria Island, Lagos</span></li>
+                        <li><i class="fas fa-phone"></i><span>+234 800 555 0199</span></li>
+                        <li><i class="fas fa-envelope"></i><span>hello@najbeidastyles.com</span></li>
+                        <li><i class="fas fa-clock"></i><span>Mon-Sat: 9:00 AM - 8:00 PM</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 <a href="index.html">Najbeida Styles</a>. All Rights Reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="privacy.html">Privacy Policy</a>
+                        <span>|</span>
+                        <a href="terms.html">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+    <script src="script.js"></script>
+</body>
+</html>

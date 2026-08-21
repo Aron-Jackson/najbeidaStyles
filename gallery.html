@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Najbeida Styles</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ======================================== -->
+    <!-- HEADER                                 -->
+    <!-- ======================================== -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-crown"></i>
+                    <span>Najbeida</span>
+                    <span class="logo-light">Styles</span>
+                </a>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                    <li><a href="shop.html" class="nav-link">Shop</a></li>
+                    <li><a href="products.html" class="nav-link">Products</a></li>
+                    <li><a href="booking.html" class="nav-link">Booking</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="header-icons">
+                    <button class="icon-btn" id="searchToggle"><i class="fas fa-search"></i></button>
+                    <button class="icon-btn"><i class="fas fa-heart"></i><span class="badge">0</span></button>
+                    <button class="icon-btn"><i class="fas fa-shopping-bag"></i><span class="badge">0</span></button>
+                    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ======================================== -->
+    <!-- PAGE BANNER                            -->
+    <!-- ======================================== -->
+    <section class="page-banner">
+        <div class="container">
+            <div class="banner-content">
+                <h1>Our Gallery</h1>
+                <nav class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span class="separator">/</span>
+                    <span>Gallery</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- GALLERY FILTERS                        -->
+    <!-- ======================================== -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Our <span>Fashion Gallery</span></h2>
+                <p class="section-subtitle">Explore our collection of stunning fashion pieces and designs</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="bridal">Bridal</button>
+                <button class="filter-btn" data-filter="evening">Evening</button>
+                <button class="filter-btn" data-filter="casual">Casual</button>
+                <button class="filter-btn" data-filter="corporate">Corporate</button>
+                <button class="filter-btn" data-filter="african">African Print</button>
+                <button class="filter-btn" data-filter="accessories">Accessories</button>
+            </div>
+
+            <!-- Gallery Masonry Grid -->
+            <div class="gallery-masonry" id="galleryMasonry">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item" data-category="bridal">
+                    <img src="images/bridal gown.webp" alt="Bridal Gown" loading="lazy">
+                    <!-- Replace gallery1.jpg with your own image -->
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Elegant Bridal Gown</h3>
+                            <p>Custom designed for a timeless wedding look</p>
+                            <button class="gallery-view-btn" data-image="images/gallery1.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item" data-category="evening">
+                    <img src="images/evening gown.jpg" alt="Evening Gown" loading="lazy">
+                    <!-- Replace gallery2.jpg with your own image -->
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Red Carpet Gown</h3>
+                            <p>Stunning evening wear for special occasions</p>
+                            <button class="gallery-view-btn" data-image="images/gallery2.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item" data-category="african">
+                    <img src="images/african print.webp" alt="African Print" loading="lazy">
+                    <!-- Replace gallery3.jpg with your own image -->
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Ankara Collection</h3>
+                            <p>Vibrant African print designs</p>
+                            <button class="gallery-view-btn" data-image="images/gallery3.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item" data-category="casual">
+                    <img src="images/casual wear.webp" alt="Casual Wear" loading="lazy">
+                    <!-- Replace gallery4.jpg with your own image -->
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Chic Casual Style</h3>
+                            <p>Effortless everyday elegance</p>
+                            <button class="gallery-view-btn" data-image="images/gallery4.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item" data-category="corporate">
+                    <img src="images/cooperate collection .jpeg" alt="Corporate Wear" loading="lazy">
+                    <!-- Replace gallery5.jpg with your own image -->
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Executive Suit</h3>
+                            <p>Professional and elegant corporate wear</p>
+                            <button class="gallery-view-btn" data-image="images/gallery5.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item" data-category="bridal">
+                    <img src="images/gallery6.jpg" alt="Bridal Party" loading="lazy">
+                    <!-- Replace gallery6.jpg with your own image -->
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Bridesmaid Dresses</h3>
+                            <p>Coordinated elegance for the bridal party</p>
+                            <button class="gallery-view-btn" data-image="images/gallery6.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 7 -->
+                <div class="gallery-item" data-category="accessories">
+                    <img src="images/gallery7.jpg" alt="Accessories" loading="lazy">
+                    <!-- Replace gallery7.jpg with your own image -->
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Handcrafted Accessories</h3>
+                            <p>Beautiful pieces to complete any outfit</p>
+                            <button class="gallery-view-btn" data-image="images/gallery7.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 8 -->
+                <div class="gallery-item" data-category="evening">
+                    <img src="images/gallery8.jpg" alt="Evening Dress" loading="lazy">
+                    <!-- Replace gallery8.jpg with your own image -->
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Glamorous Evening Dress</h3>
+                            <p>Make a statement at your next formal event</p>
+                            <button class="gallery-view-btn" data-image="images/gallery8.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 9 -->
+                <div class="gallery-item" data-category="african">
+                    <img src="images/gallery9.jpg" alt="African Print" loading="lazy">
+                    <!-- Replace gallery9.jpg with your own image -->
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Modern Ankara Designs</h3>
+                            <p>Contemporary takes on traditional prints</p>
+                            <button class="gallery-view-btn" data-image="images/gallery9.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 10 -->
+                <div class="gallery-item" data-category="corporate">
+                    <img src="images/gallery10.jpg" alt="Corporate Style" loading="lazy">
+                    <!-- Replace gallery10.jpg with your own image -->
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Power Suit Collection</h3>
+                            <p>For the modern professional woman</p>
+                            <button class="gallery-view-btn" data-image="images/gallery10.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 11 -->
+                <div class="gallery-item" data-category="casual">
+                    <img src="images/gallery11.jpg" alt="Casual Style" loading="lazy">
+                    <!-- Replace gallery11.jpg with your own image -->
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Weekend Chic</h3>
+                            <p>Relaxed and stylish casual looks</p>
+                            <button class="gallery-view-btn" data-image="images/gallery11.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 12 -->
+                <div class="gallery-item" data-category="accessories">
+                    <img src="images/gallery12.jpg" alt="Handbags" loading="lazy">
+                    <!-- Replace gallery12.jpg with your own image -->
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Luxury Handbags</h3>
+                            <p>Perfect accessories for every outfit</p>
+                            <button class="gallery-view-btn" data-image="images/gallery12.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-footer">
+                <a href="shop.html" class="btn btn-secondary">View All Products <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- FOOTER                                 -->
+    <!-- ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-crown"></i>
+                        <span>Najbeida</span>
+                        <span class="logo-light">Styles</span>
+                    </a>
+                    <p>Elevating fashion with elegance and style. Since 2010, we've been crafting premium fashion pieces that empower individuals to express their unique identity.</p>
+                    <div class="footer-socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html">Custom Tailoring</a></li>
+                        <li><a href="services.html">Bridal Wear</a></li>
+                        <li><a href="services.html">Fashion Consultation</a></li>
+                        <li><a href="services.html">Alterations</a></li>
+                        <li><a href="booking.html">Book Appointment</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i><span>12 Fashion Avenue, Victoria Island, Lagos</span></li>
+                        <li><i class="fas fa-phone"></i><span>+234 800 555 0199</span></li>
+                        <li><i class="fas fa-envelope"></i><span>hello@najbeidastyles.com</span></li>
+                        <li><i class="fas fa-clock"></i><span>Mon-Sat: 9:00 AM - 8:00 PM</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 <a href="index.html">Najbeida Styles</a>. All Rights Reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="privacy.html">Privacy Policy</a>
+                        <span>|</span>
+                        <a href="terms.html">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+    <script src="script.js"></script>
+</body>
+</html>
